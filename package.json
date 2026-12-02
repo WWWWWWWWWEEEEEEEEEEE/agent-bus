@@ -1,0 +1,46 @@
+{
+  "name": "agent-bus",
+  "version": "0.4.0",
+  "description": "A tiny local/LAN message bus for multi-agent workflows: HTTP daemon, MCP server, CLI and an optional L2 orchestrator.",
+  "type": "module",
+  "main": "busd.mjs",
+  "bin": {
+    "agent-bus": "bus.mjs",
+    "agent-busd": "busd.mjs",
+    "agent-bus-mcp": "mcp-bus.mjs",
+    "agent-bus-orchestrator": "orchestrator.mjs"
+  },
+  "scripts": {
+    "start": "node busd.mjs",
+    "mcp": "node mcp-bus.mjs",
+    "test": "node smoke.mjs && node smoke-orch.mjs",
+    "test:bus": "node smoke.mjs",
+    "test:orch": "node smoke-orch.mjs"
+  },
+  "files": [
+    "busd.mjs",
+    "bus.mjs",
+    "bus.cmd",
+    "mcp-bus.mjs",
+    "orchestrator.mjs",
+    "smoke.mjs",
+    "smoke-orch.mjs",
+    "PROTOCOL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent",
+    "multi-agent",
+    "message-bus",
+    "orchestrator",
+    "task-queue",
+    "lan"
+  ],
+  "license": "MIT"
+}

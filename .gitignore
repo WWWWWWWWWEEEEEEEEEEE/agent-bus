@@ -1,0 +1,9 @@
+data/
+data-smoke*/
+node_modules/
+*.log
+*.pid
+orchestrator.json
+.env
+.DS_Store
+Thumbs.db
